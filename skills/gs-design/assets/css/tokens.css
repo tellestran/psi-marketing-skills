@@ -1,0 +1,93 @@
+:root {
+  /* Xanh đêm: màu chính của logo */
+  --gs-navy-900: #021b36;
+  --gs-navy-700: #032d56;
+  --gs-navy-600: #0b4a85;
+  --gs-navy-300: #8aa9c6;
+  --gs-navy-50: #e9eff5;
+
+  /* Hổ phách: vòng tay trái của logo */
+  --gs-amber-700: #855205;
+  --gs-amber-500: #d38c14;
+  --gs-amber-400: #e6a93c;
+  --gs-amber-50: #fcf3e2;
+
+  /* Xanh ngọc: chấm tròn và chữ PROFESSIONAL */
+  --gs-teal-700: #046a71;
+  --gs-teal-500: #03949d;
+  --gs-teal-300: #6fcdd2;
+  --gs-teal-50: #e4f4f5;
+
+  /* Màu trung tính */
+  --gs-ink: #12202f;
+  --gs-gray-600: #536171;
+  --gs-gray-400: #7f8b98;
+  --gs-gray-200: #d5dce4;
+  --gs-mist: #f3f6f9;
+  --gs-white: #ffffff;
+
+  /* Màu trạng thái */
+  --gs-success: #1f7a4d;
+  --gs-info: #1d5fa8;
+  --gs-warning: #a84a06;
+  --gs-error: #c8102e;
+
+  /* Vai trò: trang web chỉ dùng nhóm này */
+  --gs-bg: var(--gs-white);
+  --gs-bg-soft: var(--gs-mist);
+  --gs-bg-dark: var(--gs-navy-900);
+  --gs-bg-brand: var(--gs-navy-700);
+  --gs-bg-second: var(--gs-teal-700);
+  --gs-text: var(--gs-ink);
+  --gs-text-heading: var(--gs-navy-700);
+  --gs-text-muted: var(--gs-gray-600);
+  --gs-text-inverse: var(--gs-white);
+  --gs-border: var(--gs-gray-200);
+  --gs-border-control: var(--gs-gray-400);
+  --gs-action: var(--gs-navy-700);
+  --gs-action-hover: var(--gs-navy-600);
+  --gs-action-active: var(--gs-navy-900);
+  --gs-link: var(--gs-teal-700);
+  --gs-accent: var(--gs-amber-500);
+  --gs-accent-hover: var(--gs-amber-400);
+  --gs-focus: var(--gs-teal-700);
+
+  /* Chữ: có chân cho tiêu đề, không chân kế thừa từ PSI */
+  --gs-font-display: "STIX Two Text", "Times New Roman", serif;
+  --gs-font: "Montserrat", "Segoe UI", Arial, sans-serif;
+  --gs-display: clamp(2.625rem, 1.65rem + 4.1vw, 4.875rem);
+  --gs-h1: clamp(2.125rem, 1.6rem + 2.2vw, 3.5rem);
+  --gs-h2: clamp(1.75rem, 1.45rem + 1.3vw, 2.5rem);
+  --gs-h3: 1.625rem;
+  --gs-h4: 1.0625rem;
+  --gs-lead: clamp(1.25rem, 1.1rem + .6vw, 1.625rem);
+  --gs-body: 1rem;
+  --gs-small: .875rem;
+  --gs-tracking-label: .2em;
+
+  /* Khoảng cách, bội số của 4px */
+  --gs-space-1: 4px;
+  --gs-space-2: 8px;
+  --gs-space-3: 12px;
+  --gs-space-4: 16px;
+  --gs-space-6: 24px;
+  --gs-space-8: 32px;
+  --gs-space-12: 48px;
+  --gs-space-16: 64px;
+  --gs-space-24: 96px;
+
+  /* Hình khối */
+  --gs-radius-sm: 6px;
+  --gs-radius-md: 10px;
+  --gs-radius-lg: 18px;
+  --gs-radius-pill: 999px;
+  --gs-shadow-card: 0 2px 10px rgb(2 27 54 / .09);
+  --gs-shadow-float: 0 14px 40px rgb(2 27 54 / .18);
+
+  /* Lưới và chuyển động */
+  --gs-container: 1240px;
+  --gs-gutter: clamp(16px, 5vw, 64px);
+  --gs-fast: 160ms;
+  --gs-slow: 320ms;
+  --gs-ease: cubic-bezier(.2, .7, .2, 1);
+}

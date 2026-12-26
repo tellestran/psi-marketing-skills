@@ -1,0 +1,81 @@
+:root {
+  /* Màu thương hiệu */
+  --psi-red-700: #6b1418;
+  --psi-red-600: #871b20;
+  --psi-red-500: #a01c20;
+  --psi-red-400: #de4a55;
+  --psi-red-50: #fbeeee;
+  --psi-logo-red: #ee3129;
+  --psi-flag-red: #ed1c24;
+  --psi-yellow: #fbc62c;
+  --psi-gold: #edbb38;
+  --psi-orange: #f7941d;
+  --psi-yellow-50: #fff6da;
+
+  /* Màu trung tính */
+  --psi-ink: #231f20;
+  --psi-charcoal: #333333;
+  --psi-gray-600: #5d5e5e;
+  --psi-gray-400: #8a8b8e;
+  --psi-gray-200: #d9dbde;
+  --psi-mist: #f3f5f8;
+  --psi-white: #ffffff;
+
+  /* Màu trạng thái */
+  --psi-success: #1f7a4d;
+  --psi-info: #1d5fa8;
+  --psi-warning: #b45309;
+  --psi-error: #c8102e;
+
+  /* Vai trò: trang web chỉ dùng nhóm này */
+  --psi-bg: var(--psi-white);
+  --psi-bg-soft: var(--psi-mist);
+  --psi-bg-dark: var(--psi-charcoal);
+  --psi-bg-brand: var(--psi-red-600);
+  --psi-text: var(--psi-ink);
+  --psi-text-muted: var(--psi-gray-600);
+  --psi-text-inverse: var(--psi-white);
+  --psi-border: var(--psi-gray-200);
+  --psi-border-control: var(--psi-gray-400);
+  --psi-action: var(--psi-red-500);
+  --psi-action-hover: var(--psi-red-600);
+  --psi-action-active: var(--psi-red-700);
+  --psi-accent: var(--psi-yellow);
+  --psi-focus: var(--psi-ink);
+
+  /* Chữ */
+  --psi-font: "Montserrat", "Segoe UI", Arial, sans-serif;
+  --psi-display: clamp(2.5rem, 1.6rem + 3.8vw, 4.5rem);
+  --psi-h1: clamp(2rem, 1.5rem + 2.1vw, 3.25rem);
+  --psi-h2: clamp(1.625rem, 1.35rem + 1.2vw, 2.25rem);
+  --psi-h3: 1.375rem;
+  --psi-lead: clamp(1.25rem, 1.1rem + .6vw, 1.625rem);
+  --psi-body: 1rem;
+  --psi-small: .875rem;
+
+  /* Khoảng cách, bội số của 4px */
+  --psi-space-1: 4px;
+  --psi-space-2: 8px;
+  --psi-space-3: 12px;
+  --psi-space-4: 16px;
+  --psi-space-6: 24px;
+  --psi-space-8: 32px;
+  --psi-space-12: 48px;
+  --psi-space-16: 64px;
+  --psi-space-24: 96px;
+
+  /* Hình khối */
+  --psi-radius-sm: 6px;
+  --psi-radius-md: 12px;
+  --psi-radius-lg: 20px;
+  --psi-radius-pill: 999px;
+  --psi-shadow-card: 0 2px 10px rgb(35 31 32 / .08);
+  --psi-shadow-float: 0 14px 40px rgb(35 31 32 / .16);
+
+  /* Lưới và chuyển động */
+  --psi-container: 1240px;
+  --psi-gutter: clamp(16px, 5vw, 64px);
+  --psi-fast: 160ms;
+  --psi-slow: 320ms;
+  --psi-ease: cubic-bezier(.2, .7, .2, 1);
+}

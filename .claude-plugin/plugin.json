@@ -1,0 +1,9 @@
+{
+  "name": "psi-marketing-skills",
+  "description": "Skill thiết kế theo thương hiệu PSI Group, GS Professional và IWS Group",
+  "version": "1.0.0",
+  "author": {
+    "name": "tellestran"
+  },
+  "repository": "https://github.com/tellestran/psi-marketing-skills"
+}

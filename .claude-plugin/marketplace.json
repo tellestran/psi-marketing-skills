@@ -1,0 +1,16 @@
+{
+  "name": "psi-marketing-skills",
+  "owner": {
+    "name": "tellestran"
+  },
+  "metadata": {
+    "description": "Skill thiết kế theo thương hiệu PSI Group, GS Professional và IWS Group"
+  },
+  "plugins": [
+    {
+      "name": "psi-marketing-skills",
+      "source": "./",
+      "description": "Skill thiết kế theo thương hiệu PSI Group, GS Professional và IWS Group"
+    }
+  ]
+}
